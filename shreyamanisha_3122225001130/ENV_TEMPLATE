@@ -1,0 +1,7 @@
+# Copy this file to .env and fill in the values.
+MONGO_URI=<your_mongo_uri_here>
+OSV_BASE_URL=https://api.osv.dev
+DETERMINE_VERSION_PAYLOAD={}
+QUERY_PAYLOAD={}
+QUERYBATCH_PAYLOAD=[]
+
